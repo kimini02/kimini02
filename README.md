@@ -1,22 +1,17 @@
-## 💻 Project
+<p align="center">
+  <img src="./assets/intro-comic.png" width="620" alt="백엔드 개발자 김민희 소개 네 컷: 꾸준히 배우고 성장하는 개발자, 팀과의 소통, 공모전 수상, 유지보수와 운영 비용까지 고민">
+</p>
 
-### [ForenShield AI ↗](https://github.com/kimini02/forenshield-ai-portfolio)
-AI 기반 딥페이크 탐지 및 디지털 증거 무결성 검증 플랫폼 · 팀 프로젝트 · 2026.05 ~ 2026.07 · **SK쉴더스 루키즈 최우수상**
-
-- **조회 성능 개선** — DB 페이징 적용으로 사건 목록 조회 p95 **3.23s → 0.40s**
-- **승인 처리 개선** — PDF·블록체인 작업 분리로 승인 트랜잭션 **5,172ms → 16ms** (외부 지연 5초 조건)
-- **중복 발급 방지** — 동시 승인 10건에서 발급 작업 **10건 → 1건**으로 개선
-
-## 👋 About Me
-
-탄탄한 백엔드 기본기를 바탕으로 쿼리 성능과 데이터 정합성을 개선하는 개발자입니다.
-
-[📄 이력서](https://app.notion.com/p/Backend-Developer-290af86352e282cf90958151fe6993d4?source=copy_link) · [✍️ 개발 블로그](https://mini-0923.tistory.com/)
+<p align="center">
+  📄 <a href="https://app.notion.com/p/Backend-Developer-290af86352e282cf90958151fe6993d4?source=copy_link">이력서</a> · ✍️ <a href="https://mini-0923.tistory.com/">개발 블로그</a>
+</p>
 
 ## 🛠 Tech Stack
 
-**Backend** · Java, Spring Boot, JPA, MySQL, PostgreSQL  
-**Other** · PHP, Python, React, TypeScript, Docker
+**Backend** · Java 17, Spring Boot, Spring Security, SQL(JdbcTemplate), JPA  
+**Database** · MariaDB, PostgreSQL, Redis  
+**Test · Infra** · JUnit, Testcontainers, AWS EC2, Nginx, GitHub Actions  
+**Other** · React, TypeScript, PHP, Python, Docker
 
 ## 💼 Experience
 
