@@ -2,9 +2,20 @@
   <img src="./assets/intro-comic.png" width="620" alt="백엔드 개발자 김민희 소개 네 컷: 꾸준히 배우고 성장하는 개발자, 팀과의 소통, 공모전 수상, 유지보수와 운영 비용까지 고민">
 </p>
 
-<p align="center">
-  📄 <a href="https://app.notion.com/p/Backend-Developer-290af86352e282cf90958151fe6993d4?source=copy_link">이력서</a> · ✍️ <a href="https://mini-0923.tistory.com/">개발 블로그</a>
-</p>
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="300">
+      <h3><a href="https://app.notion.com/p/Backend-Developer-290af86352e282cf90958151fe6993d4">📄 이력서</a></h3>
+      <sub>Notion</sub>
+    </td>
+    <td align="center" width="300">
+      <h3><a href="https://mini-0923.tistory.com/">✍️ 개발 블로그</a></h3>
+      <sub>Tistory</sub>
+    </td>
+  </tr>
+</table>
+</div>
 
 ## 🛠 Tech Stack
 
