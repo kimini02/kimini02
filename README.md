@@ -6,8 +6,8 @@
 <table>
   <tr>
     <td align="center" width="300">
-      <h3><a href="https://app.notion.com/p/Backend-Developer-290af86352e282cf90958151fe6993d4">📄 이력서</a></h3>
-      <sub>Notion</sub>
+      <h3><a href="./assets/resume.pdf">📄 이력서</a></h3>
+      <sub>PDF</sub>
     </td>
     <td align="center" width="300">
       <h3><a href="https://mini-0923.tistory.com/">✍️ 개발 블로그</a></h3>
@@ -27,8 +27,8 @@
 ## 💼 Experience
 
 - **SK쉴더스 루키즈 개발 트랙 5기** · 2026.01 ~ 2026.07  
-  Java·Spring 기반 개발 교육 및 팀 프로젝트
+  Java·Spring 기반 보안 웹개발 과정 · 최종 프로젝트 최우수상
 - **(주)펀웨이브 · 백엔드 인턴** · 2024.08 ~ 2024.11  
-  PHP·SQL 기반 게임 상점 구매·판매 및 강화 시스템 구현
-- **VR·AR·AI PM 양성과정** · 2024.05 ~ 2024.08  
-  서비스 기획 및 PM 실무 교육 192시간 수료
+  PHP·SQL 기반 게임 상점, 아이템 거래 및 강화 시스템의 서버 로직 개발
+- **전주시청 · 웹 개발 일경험** · 2024.05 ~ 2024.07  
+  홈페이지 유지보수 및 축제 웹사이트 개발 참여
